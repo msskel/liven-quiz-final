@@ -1,0 +1,30 @@
+apiVersion: backstage.io/v1alpha1
+kind: ProofOfConcept
+metadata:
+  name: liven-quiz-final
+  title: Liven Quiz Final
+  description: Proof of concept for liven-quiz-final
+  annotations:
+    github.com/project-slug: sf34gsd/liven-quiz-final
+    poc.liven.ai/docker-image: gcr.io/liven-development/liven-quiz-final:latest
+  tags:
+    - poc
+    - experimental
+  links:
+    - url: https://github.com/sf34gsd/liven-quiz-final
+      title: GitHub Repository
+      icon: github
+spec:
+  type: api
+  lifecycle: experimental
+  owner: ai-labs
+  repository: https://github.com/sf34gsd/liven-quiz-final
+  dockerImage: gcr.io/liven-development/liven-quiz-final:latest
+  deploymentStatus: stopped
+  infrastructure:
+    provider: cloudrun
+    region: us-central1
+    serviceName: liven-quiz-final
+    resources:
+      cpu: 1
+      memory: 512Mi
